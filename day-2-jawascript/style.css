@@ -1,0 +1,125 @@
+/* ===== Notifications Page - style.css ===== */
+
+* {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  background-color: hsl(210, 60%, 98%);
+}
+
+/* Notification rows */
+.notification-row {
+  background: white;
+  transition: background 0.2s ease;
+}
+
+.notification-row.unread {
+  background: hsl(210, 60%, 98%);
+}
+
+/* Red unread dot */
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: hsl(1, 90%, 64%);
+  margin-left: 4px;
+  vertical-align: middle;
+}
+
+/* Blue link text (group/post names) */
+.link-blue {
+  color: hsl(219, 85%, 26%);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.link-blue:hover {
+  color: hsl(219, 85%, 50%);
+}
+
+/* Timestamp */
+.time {
+  color: hsl(219, 14%, 63%);
+}
+
+/* Notification body text */
+.notif-text {
+  font-size: 15px;
+  color: hsl(219, 12%, 42%);
+}
+
+/* User name */
+.name {
+  font-weight: 800;
+  color: hsl(224, 21%, 14%);
+  cursor: pointer;
+}
+
+.name:hover {
+  color: hsl(219, 85%, 26%);
+}
+
+/* Mark all as read button */
+.mark-read {
+  color: hsl(219, 12%, 42%);
+  font-size: 15px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.mark-read:hover {
+  color: hsl(219, 85%, 26%);
+}
+
+/* Notification count badge */
+.count-badge {
+  background: hsl(219, 85%, 26%);
+  color: white;
+  font-weight: 800;
+  font-size: 14px;
+  padding: 2px 10px;
+  border-radius: 6px;
+}
+
+/* Private message box */
+.private-msg {
+  border: 1px solid hsl(205, 33%, 90%);
+  border-radius: 8px;
+  padding: 16px;
+  color: hsl(219, 12%, 42%);
+  font-size: 15px;
+  margin-top: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.private-msg:hover {
+  background: hsl(211, 68%, 94%);
+}
+
+/* Avatar images */
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Chess thumbnail */
+.chess-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.chess-img:hover {
+  opacity: 0.85;
+}

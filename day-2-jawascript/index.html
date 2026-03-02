@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications Page</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAABO1BMVEUAAAD////////////////////////////////////////////////////////////////////////////////////////////////////////////////l9Pff8fS54ein2eOn2eL9/v684unr9vj7/f7c8PSl2eKHzNil2OLv+Prz+vue1eB3xdOq2uPm9Pf29/vy8/n3/Py13+eEyteZ097P6u/2+/zByeKOm8r8/f7u+Pq+4+qOz9uU0dzo9fjb4O5meLbh5fH0+vvV7fHx+fv8/P2Gk8Wbps+44eim2eLW2+xkdrXO1Oit3OWttthperja3u7u+Pn6+/2hrNJneLfFy+P7+/23v92IlcbN0ufx8/nj5/Kbp9BsfbltfrqAj8ORnsvg5PD+/v/v8ffQ1em0vduqtNfn6vS/61TcAAAAHHRSTlMAAAQqbK3Z8v0DN5ff+xqJ6jbC/kHBAjjp3qz8qSKHsgAAAAFiS0dEAf8CLd4AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQfiChMPAx5FOtlkAAABSUlEQVQ4y4WTZ2OCMBCGc4IMEXAPjB10771t7dLuXbv3/v+/oNigIYjN+4HcJU9CcgMhVxASxLAkK4oshUUhBIgVqBEtqmNXelSLqF4EwDBjmFHMNADoejyRxD4lE/EGAZCScICkFCGc/YHrDkHOACON2yhtOABkTNxWZgYQZHPeqWKH18tlAakas6ezi3E1FQl5Fuhm3LyARD0AsIs9vSSmIrJwC9DXPzA4NEx8C0ktwMjo2PiE3YgFkokxOdUEpmdm5+YXXEBGCjEWl5bpHVZKq2tlMq+gAjHWNza9r9jarpD5QuMX1Z3dv3Fvn72T3LzkweFRfSgd+xJGn3lyeuZ8K+csYNFAXVzWrqr+bDmBoqG+vqnd3t3bDOCE2push8en55fXNzZZTLrfPz6/vn+oX083t2C4JccvWm7Z8xuH33r85v2v/X8Bp/FiyVLnL/0AAAAldEVYdGRhdGU6Y3JlYXRlADIwMTgtMTAtMTlUMTU6MDM6MzArMDI6MDCzEaEaAAAAJXRFWHRkYXRlOm1vZGlmeQAyMDE4LTEwLTE5VDE1OjAzOjMwKzAyOjAwwkwZpgAAAFd6VFh0UmF3IHByb2ZpbGUgdHlwZSBpcHRjAAB4nOPyDAhxVigoyk/LzEnlUgADIwsuYwsTIxNLkxQDEyBEgDTDZAMjs1Qgy9jUyMTMxBzEB8uASKBKLgDqFxF08kI1lQAAAABJRU5ErkJggg==">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+  <div class="w-full max-w-[730px] bg-white rounded-2xl shadow-sm p-6 md:p-8">
+
+    <!-- Header -->
+    <div class="flex items-center justify-between mb-6">
+      <div class="flex items-center gap-3">
+        <h1 style="font-size:22px; font-weight:800; color:hsl(224,21%,14%);">Notifications</h1>
+        <span class="count-badge" id="badge">3</span>
+      </div>
+      <button class="mark-read" id="markReadBtn">Mark all as read</button>
+    </div>
+
+    <!-- Notifications List -->
+    <div class="flex flex-col gap-1" id="notif-list">
+
+      <!-- 1: Mark Webber - UNREAD -->
+      <div class="notification-row unread rounded-xl p-4 flex items-start gap-4" data-unread="true">
+        <img class="avatar" src="assets/images/avatar-mark-webber.webp" alt="Mark Webber">
+        <div class="flex-1">
+          <p class="notif-text">
+            <span class="name">Mark Webber</span> reacted to your recent post
+            <span class="link-blue"> My first tournament today!</span><span class="dot"></span>
+          </p>
+          <p class="time text-sm mt-1">1m ago</p>
+        </div>
+      </div>
+
+      <!-- 2: Angela Gray - UNREAD -->
+      <div class="notification-row unread rounded-xl p-4 flex items-start gap-4" data-unread="true">
+        <img class="avatar" src="assets/images/avatar-anna-kim.webp"
+        alt="Angela Gray">
+        <div class="flex-1">
+          <p class="notif-text">
+            <span class="name">Angela Gray</span> followed you<span class="dot"></span>
+          </p>
+          <p class="time text-sm mt-1">5m ago</p>
+        </div>
+      </div>
+
+      <!-- 3: Jacob Thompson - UNREAD -->
+      <div class="notification-row unread rounded-xl p-4 flex items-start gap-4" data-unread="true">
+        <img class="avatar" src="assets/images/avatar-jacob-thompson.webp"
+         alt="Jacob Thompson">
+        <div class="flex-1">
+          <p class="notif-text">
+            <span class="name">Jacob Thompson</span> has joined your group
+            <span class="link-blue"> Chess Club</span><span class="dot"></span>
+          </p>
+          <p class="time text-sm mt-1">1 day ago</p>
+        </div>
+      </div>
+
+       <!-- 4: Rizky Hasanuddin - READ -->
+      <div class="notification-row rounded-xl p-4 flex items-start gap-4" data-unread="false">
+        <img class="avatar" src="data:image/webp;base64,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" alt="Rizky Hasanuddin">
+        <div class="flex-1">
+          <p class="notif-text">
+            <span class="name">Rizky Hasanuddin</span> sent you a private message
+          </p>
+          <p class="time text-sm mt-1">5 days ago</p>
+          <div class="private-msg">
+            Hello, thanks for setting up the Chess Club. I've been a member for a few weeks now and I'm already having lots of fun and improving my game.
+          </div>
+        </div>
+      </div>
+
+      <!-- 5: Kimberly Smith - READ -->
+      <div class="notification-row rounded-xl p-4 flex items-start gap-4" data-unread="false">
+        <img class="avatar" src="assets/images/avatar-kimberly-smith.webp"
+        alt="Kimberly Smith">
+        <div class="flex-1">
+          <p class="notif-text">
+            <span class="name">Kimberly Smith</span> commented on your picture
+          </p>
+          <p class="time text-sm mt-1">1 week ago</p>
+        </div>
+        <img class="chess-img" src="assets/images/image-chess.webp"
+        alt="chess">
+      </div>
+
+      <!-- 6: Nathan Peterson - READ -->
+      <div class="notification-row rounded-xl p-4 flex items-start gap-4" data-unread="false">
+        <img class="avatar" src="assets/images/avatar-nathan-peterson.webp"
+         alt="Nathan Peterson">
+        <div class="flex-1">
+          <p class="notif-text">
+            <span class="name">Nathan Peterson</span> reacted to your recent post
+            <span class="link-blue"> 5 end-game strategies to increase your win rate</span>
+          </p>
+          <p class="time text-sm mt-1">2 weeks ago</p>
+        </div>
+      </div>
+
+    
+     <!-- 7: Anna Kim - READ -->
+      <div class="notification-row rounded-xl p-4 flex items-start gap-4" data-unread="false">
+        <img class="avatar" src="data:image/webp;base64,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" alt="Anna Kim">
+        <div class="flex-1">
+          <p class="notif-text">
+            <span class="name">Anna Kim</span> left the group
+            <span class="link-blue"> Chess Club</span>
+          </p>
+          <p class="time text-sm mt-1">2 weeks ago</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
